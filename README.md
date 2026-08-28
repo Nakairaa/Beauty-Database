@@ -1,4 +1,4 @@
-# Beauty Product Database
+# Ecommerce Database and Analysis Portfolia
 
 ## Project Overview
 A relational database modelling a beauty product retail business, demonstrating 
