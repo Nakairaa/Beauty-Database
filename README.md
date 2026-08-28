@@ -34,16 +34,16 @@ data modelling, SQL queries, and database automation.
 
 ## Implemented Features
 
-8 relational tables with PK/FK constraints
-3 types of joins (INNER, LEFT, multiple JOINs)
-2 views for multi-table queries
-Stored function: `apply_discount()` for price calculations
-Subquery example: Finding products below category average price
-ER diagram included
-Stored procedure: `GetProductDetails()` retrieves full product info
-Trigger: `after_order_insert` logs all new orders to audit table
-Event: `delete_old_logs` auto-deletes logs older than 30 days
-View with 4 tables: `vw_product_summary` joins products, categories, brands, reviews
+8 relational tables with PK/FK constraints,
+3 types of joins (INNER, LEFT, multiple JOINs),
+2 views for multi-table queries,
+Stored function: `apply_discount()` for price calculations,
+Subquery example: Finding products below category average price,
+ER diagram included,
+Stored procedure: `GetProductDetails()` retrieves full product info,
+Trigger: `after_order_insert` logs all new orders to audit table,
+Event: `delete_old_logs` auto-deletes logs older than 30 days,
+View with 4 tables: `vw_product_summary` joins products, categories, brands, reviews,
 GROUP BY/HAVING: Finding categories with avg price > £10
 
 ## How to Use
